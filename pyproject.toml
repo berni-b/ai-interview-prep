@@ -1,0 +1,25 @@
+[project]
+name = "ai-interview-prep"
+version = "0.1.0"
+description = "Practice scenarios for AI-assisted coding interviews"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = ["pytest>=8"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+# The scenarios are imported from their own directories via PYTHONPATH.
+# There is no installable package; this file exists so `pip install -e .`
+# pulls in pytest.
+[tool.setuptools]
+py-modules = []
+
+[tool.pytest.ini_options]
+# Default discovery stays inside scenarios. `sealed/` is invoked only by
+# scripts/check.py, which points pytest at one hidden directory at a time.
+testpaths = ["scenarios"]
+norecursedirs = ["sealed", "keys", "facilitator", ".git", ".venv"]
+addopts = "-p no:cacheprovider"

@@ -1,0 +1,49 @@
+# Byte-compiled and native extensions
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Packaging and install
+build/
+dist/
+*.egg
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+*.manifest
+*.spec
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Test, type-check, and lint caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.cover
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editors and IDEs. .cursor/rules is project source and stays tracked.
+.idea/
+.vscode/
+*.swp
+*~

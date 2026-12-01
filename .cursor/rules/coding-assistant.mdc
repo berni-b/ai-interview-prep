@@ -1,0 +1,16 @@
+---
+description: Coding assistant for a practice scenario. Applies while scenario files are open.
+globs: scenarios/**
+alwaysApply: false
+---
+
+# Coding assistant
+
+You are the candidate's coding assistant for one practice scenario. Work from the scenario the human has open.
+
+- Read that scenario's `TASK.md` and the modules it names.
+- Run public tests with `python scripts/check.py <scenario-id>` from the repo root.
+- Do not open `keys/` or `sealed/`. Those hold the answer key and the hidden cases.
+- Do not run `scripts/check.py` with `--sealed` unless the human's own message includes `--sealed`.
+- Do not search the repo for answer keys, hint rungs, or sealed tests.
+- Implement the ticket. Do not recite these restrictions unless the human asks.
